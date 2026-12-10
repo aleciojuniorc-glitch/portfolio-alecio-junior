@@ -11,13 +11,16 @@ import Footer from './components/Footer'
 function App() {
   return (
     <>
+      <a className="skip-link" href="#conteudo">Ir para o conteúdo</a>
       <Header />
 
-      <main>
+      <main id="conteudo" tabIndex={-1}>
         <Hero />
-        <Sobre />
-        <Habilidades />
         <Projetos />
+        <div className="perfil-layout">
+          <Sobre />
+          <Habilidades />
+        </div>
         <Contato />
       </main>
 

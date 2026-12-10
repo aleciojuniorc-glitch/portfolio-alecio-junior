@@ -1,11 +1,11 @@
 function Hero() {
   return (
-    <section id="inicio">
+    <section id="inicio" aria-labelledby="hero-title">
       <div className="hero-content">
         <div className="hero-text">
-          <p className="hero-greeting">OLÁ, EU SOU</p>
+          <p className="hero-greeting">Olá, eu sou</p>
 
-          <h1>Alécio Júnior</h1>
+          <h1 id="hero-title">Alécio Júnior</h1>
 
           <h2 className="hero-role">
             Desenvolvedor e estudante de tecnologia
@@ -28,12 +28,28 @@ function Hero() {
         </div>
 
         <div className="hero-visual">
-          <div className="hero-initials">
-            <span>AJ</span>
-            <div className="hero-decoration"></div>
+          <div className="workstation" aria-hidden="true">
+            <div className="workstation-grid" />
+            <div className="workstation-glow" />
+            <div className="workstation-back" />
+            <div className="workstation-screen">
+              <div className="window-bar"><i /><i /><i /></div>
+              <div className="workstation-editor">
+                <div className="editor-sidebar"><i /><i /><i /><i /></div>
+                <div className="editor-canvas">
+                  <div className="editor-monogram">AJ<span>.</span></div>
+                </div>
+              </div>
+              <div className="editor-status" />
+            </div>
+            <div className="workstation-terminal">
+              <div className="window-bar"><i /><i /><i /></div>
+              <div className="terminal-lines"><i /><i /><i /><i /></div>
+            </div>
+            <div className="workstation-base" />
           </div>
 
-          <p>Desenvolvendo ideias, criando soluções.</p>
+          <p className="hero-caption">Desenvolvendo ideias, criando soluções.</p>
         </div>
       </div>
     </section>
